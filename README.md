@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # healthy_life
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# HealthyLife
+Application Flutter de suivi de santé et bien-être
+>>>>>>> fd7ffe166afbeb4455eff37f9ade5e7566eeb2a1
