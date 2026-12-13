@@ -101,11 +101,11 @@ flutter run
 
 ## 📸 Screenshots
 
-> ![Login](image.png)
-![Acceuil](image-1.png)
-![Mes Habitudes](image-3.png)
-![Mes Rendez-vous](image-4.png)
-![Mes Médicaments](image-5.png)
+> ![Login](docs/screenshots/image.png)
+![Acceuil](docs/screenshots/image-1.png)
+![Mes Habitudes](docs/screenshots/image-3.png)
+![Mes Rendez-vous](docs/screenshots/image-4.png)
+![Mes Médicaments](docs/screenshots/image-5.png)
 ---
 
 ## 👩‍💻 Auteure
